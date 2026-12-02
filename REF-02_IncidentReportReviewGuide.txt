@@ -1,0 +1,9 @@
+# REF-02 — REVIEW GATE BETWEEN CHAIN STEPS (production guide)
+Before submitting PROMPT-03B:
+- Confirm AUTH-01 counts: 20 records = 13 failures, 7 successes.
+- Check EV-003 to EV-009 sequence and UTC times (09:10–09:16).
+- Ensure any phishing statement is explicitly preliminary and no causal link is asserted to authentication activity.
+- Ensure CVE is in a separate workstream, not part of sign-in timeline.
+- Mark proposed checks and remediation as NOT completed.
+- Confirm all policy references come from POL-02.
+Only after review should the generated incident report become the input for PROMPT-03B. If editing is needed, correct it on screen before reuse.

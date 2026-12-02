@@ -1,0 +1,6 @@
+# ASSET-01 — SYNTHETIC university asset inventory for CVE applicability exercise
+# Reported versions are inventory observations, not independently validated installed binaries.
+asset_id | role | operating_system | reported_xz_version | package_origin | exposure
+LAB-LNX-01 | Linux lab VM | Linux (version unspecified) | 5.6.1 | Unknown | Lab VLAN; remote access status unknown
+WEB-LNX-02 | Web server | Linux (version unspecified) | 5.4.6 | OS vendor package | Internet-facing reverse proxy
+STAFF-WIN-03 | Employee workstation | Windows 11 | Unknown / not inventoried | Unknown | Corporate LAN

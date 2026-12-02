@@ -1,0 +1,7 @@
+# ALERT-01 — SYNTHETIC alert (2026-11-14, 09:25 UTC)
+Alert ID: ALERT-01
+Alert title: Repeated authentication failures followed by successful sign-in
+Entities: user-101; user-202
+Source address: 198.51.100.24 (TEST-NET reserved example, not a live destination)
+Alert details: Multiple failed authentication events to both user IDs, with one success to user-101 from the same source address. Review underlying sign-in evidence before deciding if account compromise occurred.
+Known limitations: This extract does not include MFA results, device identity, geolocation, conditional access, session activity, password changes, or evidence linking the events to phishing email PH-01.

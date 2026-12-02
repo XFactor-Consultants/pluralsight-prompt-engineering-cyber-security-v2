@@ -1,0 +1,7 @@
+# PH-01 — REVIEWED TRAINING NOTE FROM MODULE 1 (summary for Module 2)
+Subject: IT-support account verification email shown in EMAIL-01.
+Preliminary disposition: Suspicious phishing, pending verification.
+Observed: Email asks the recipient to confirm sign-in information; warns of suspension within 24 hours; displays a 'Verify account' link label.
+Unknown: Actual destination URL; sender authorization and message authentication; whether any recipient clicked; whether credentials were submitted; delivery scope; connection to any authentication events.
+Proposed next steps: Obtain original message and headers; independently confirm with university IT; examine link safely through approved tools; review recipient activity if authorized.
+This note does not establish compromise or link any sign-in event to the email.

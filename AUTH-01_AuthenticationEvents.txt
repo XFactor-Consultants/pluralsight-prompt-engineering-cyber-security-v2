@@ -1,0 +1,23 @@
+# AUTH-01 — SYNTHETIC authentication events for training
+# Timestamps are UTC (2026-11-14). Usernames and TEST-NET IPs are fictional.
+# Schema: event_id | timestamp_utc | user | source_ip | outcome
+EV-001 | 2026-11-14T09:00:00Z | user-101 | 203.0.113.18 | Success
+EV-002 | 2026-11-14T09:02:00Z | user-202 | 203.0.113.18 | Success
+EV-003 | 2026-11-14T09:10:00Z | user-101 | 198.51.100.24 | Failure
+EV-004 | 2026-11-14T09:11:00Z | user-101 | 198.51.100.24 | Failure
+EV-005 | 2026-11-14T09:12:00Z | user-101 | 198.51.100.24 | Failure
+EV-006 | 2026-11-14T09:13:00Z | user-101 | 198.51.100.24 | Failure
+EV-007 | 2026-11-14T09:14:00Z | user-101 | 198.51.100.24 | Failure
+EV-008 | 2026-11-14T09:15:00Z | user-101 | 198.51.100.24 | Failure
+EV-009 | 2026-11-14T09:16:00Z | user-101 | 198.51.100.24 | Success
+EV-010 | 2026-11-14T09:17:00Z | user-101 | 203.0.113.18 | Success
+EV-011 | 2026-11-14T09:18:00Z | user-202 | 198.51.100.24 | Failure
+EV-012 | 2026-11-14T09:19:00Z | user-202 | 198.51.100.24 | Failure
+EV-013 | 2026-11-14T09:20:00Z | user-202 | 198.51.100.24 | Failure
+EV-014 | 2026-11-14T09:21:00Z | user-202 | 198.51.100.24 | Failure
+EV-015 | 2026-11-14T09:22:00Z | user-202 | 203.0.113.18 | Success
+EV-016 | 2026-11-14T09:23:00Z | user-202 | 203.0.113.18 | Success
+EV-017 | 2026-11-14T09:24:00Z | user-202 | 198.51.100.24 | Failure
+EV-018 | 2026-11-14T09:25:00Z | user-101 | 192.0.2.77 | Failure
+EV-019 | 2026-11-14T09:26:00Z | user-202 | 192.0.2.77 | Failure
+EV-020 | 2026-11-14T09:27:00Z | user-101 | 203.0.113.18 | Success

@@ -1,0 +1,14 @@
+Role: You are a SOC analyst investigating sign-in activity.
+Task: Analyze AUTH-01 and ALERT-01; do not use PH-01 to explain events.
+Context: Use only supplied sources. All AUTH-01 timestamps are UTC.
+Constraints:
+- Count all rows and group by user and source IP, separating successes and failures.
+- Cite event IDs for suspicious sequences; do not invent events or enrich IP addresses.
+- Do not infer compromise from a successful sign-in or assume a relationship to phishing.
+- Distinguish observation, interpretation, unknowns, and proposed actions.
+Format:
+1. One-paragraph summary
+2. Notable timeline in UTC with event IDs
+3. Grouped table by user and source IP (count of success/failure)
+4. Suspicious patterns supported by event IDs
+5. Missing evidence and proposed checks

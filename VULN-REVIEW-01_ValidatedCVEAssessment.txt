@@ -1,0 +1,8 @@
+# VULN-REVIEW-01 — PREPARED REFERENCE REVIEW FOR RECORDING
+Sources: ADV-01, TI-02, ASSET-01. Analysis is independent from PH-01/ALERT-01.
+CVE-2024-3094: historical XZ Utils supply-chain compromise; upstream affected versions 5.6.0/5.6.1; documented CVSS v3.1 score 10.0 Critical in ADV-01.
+LAB-LNX-01: inventory reports 5.6.1, a version match; package origin/affected build and exposure NOT verified.
+WEB-LNX-02: inventory reports 5.4.6, outside listed affected upstream versions. Version is not independently validated.
+STAFF-WIN-03: no confirmed XZ inventory data; applicability unknown.
+Assessment: Conditional exposure only. No exploitation, compromise or causal connection established.
+Proposed: Confirm package origin and running libraries, consult OS/vendor guidance, prioritize verified at-risk assets and seek authorized remediation.

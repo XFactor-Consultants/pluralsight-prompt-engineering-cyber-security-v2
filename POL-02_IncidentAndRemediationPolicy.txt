@@ -1,0 +1,5 @@
+# POL-02 — SYNTHETIC university security and remediation policy excerpt
+1. An authentication alert is an investigation lead, not independent proof of account compromise. Before declaring compromise or taking disruptive action, the analyst must corroborate sign-in events with MFA, device, session, and account activity evidence, or follow an approved emergency response exception.
+2. Analysts must record event identifiers, time zone, observed facts, and unknowns in incident handoffs.
+3. Critical vulnerability findings are referred to the system owner for asset/version/provenance verification and vendor-approved remediation planning; a severe CVSS score alone does not establish exposure.
+4. Policy changes and externally shared incident conclusions require designated owner approval. AI-generated documents are drafts for human review.

@@ -1,0 +1,9 @@
+# AUTH-REVIEW-01 — PREPARED REFERENCE REVIEW FOR RECORDING (fictional)
+Source: AUTH-01 and ALERT-01. All times UTC on 2026-11-14.
+Observed: 20 events: 13 failures, 7 successes.
+By source: 198.51.100.24 — 11 failures/1 success; 203.0.113.18 — 0 failures/6 successes; 192.0.2.77 — 2 failures/0 successes.
+By user: user-101 — 7 failures/4 successes; user-202 — 6 failures/3 successes.
+Notable: EV-003 through EV-008 show six failures for user-101 from 198.51.100.24 at 09:10–09:15. EV-009 is a success for that user/source at 09:16. ALERT-01 highlights repeated failures followed by success.
+Assessment: Suspicious pattern; cannot confirm actor identity, account compromise, or a phishing connection.
+Unknown: MFA, device, session, location, post-login activity, user confirmation and account changes.
+Proposed: Correlate MFA, device and sign-in records; validate with account owner; follow policy for any escalation.
